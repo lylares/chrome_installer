@@ -38,5 +38,5 @@
 |------|--------|----------|-------------|----------|
 | **x86** | `160.0.8191.0` | 425.54 MB | `6d8a72c8445a53d3...` | [下载](https://dl.google.com/release2/chrome/ad2v6ljazmyvwlkigx7qmosqin6a_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe) |
 | **x64** | `160.0.8191.0` | 517.86 MB | `f372ec978f2ff1f8...` | [下载](https://dl.google.com/release2/chrome/hrdtodbd26vmnr4hrgpecgqvbi_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe) |
-| **ARM64** | `160.0.8190.0` | 488.59 MB | `e449c15f89ca7a72...` | [下载](https://dl.google.com/release2/chrome/aczqqwmqlbc7mujzori3k6os5t6a_160.0.8190.0/160.0.8190.0_chrome_installer_uncompressed.exe) |
+| **ARM64** | `160.0.8191.0` | 488.68 MB | `ff0795d7c700acd3...` | [下载](https://dl.google.com/release2/chrome/iw3bscio67umhmcsdrq36x2bfe_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe) |
 
