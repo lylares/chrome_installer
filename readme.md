@@ -36,7 +36,7 @@
 
 | 架构 | 版本号 | 文件大小 | SHA256 校验 | 下载链接 |
 |------|--------|----------|-------------|----------|
-| **x86** | `162.0.8230.0` | 427.61 MB | `6a60e516cb1428ad...` | [下载](https://dl.google.com/release2/chrome/adbnbneanmfn5nkxmjut5rwgwt2a_162.0.8230.0/162.0.8230.0_chrome_installer_uncompressed.exe) |
-| **x64** | `162.0.8230.0` | 747.89 MB | `3e2254205916f2d3...` | [下载](https://dl.google.com/release2/chrome/aczlcqr5y6iz434rwxms6oej5mbq_162.0.8230.0/162.0.8230.0_chrome_installer_uncompressed.exe) |
-| **ARM64** | `162.0.8230.0` | 695.22 MB | `9610fa6da4d7b6d4...` | [下载](https://dl.google.com/release2/chrome/acavfiqn7bogmhsjm6tmpu4vhkzq_162.0.8230.0/162.0.8230.0_chrome_installer_uncompressed.exe) |
+| **x86** | `162.0.8231.0` | 428.28 MB | `83731910ddd8ccfe...` | [下载](https://dl.google.com/release2/chrome/acvzozxgjqum66uv4ng5xogyg6va_162.0.8231.0/162.0.8231.0_chrome_installer_uncompressed.exe) |
+| **x64** | `162.0.8231.0` | 747.46 MB | `f536b8274cbdf339...` | [下载](https://dl.google.com/release2/chrome/igkpygrvvzivct4grp6k6cwmbu_162.0.8231.0/162.0.8231.0_chrome_installer_uncompressed.exe) |
+| **ARM64** | `162.0.8231.0` | 694.01 MB | `d2cd83f4873cf35f...` | [下载](https://dl.google.com/release2/chrome/iaxpi5z4x5o42rqwpwclqyew_162.0.8231.0/162.0.8231.0_chrome_installer_uncompressed.exe) |
 
